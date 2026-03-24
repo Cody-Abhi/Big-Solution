@@ -1,0 +1,80 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "error-container": "#fa746f",
+        "error": "#a83836",
+        "surface-container": "#ebeef0",
+        "on-secondary-fixed": "#31414e",
+        "surface-tint": "#12639e",
+        "outline": "#767c7e",
+        "surface-container-highest": "#dee3e6",
+        "secondary-container": "#d4e4f5",
+        "on-primary-container": "#003960",
+        "on-primary-fixed": "#00223d",
+        "primary-container": "#7fbdff",
+        "on-primary": "#f7f9ff",
+        "surface-container-low": "#f1f4f5",
+        "surface-container-lowest": "#ffffff",
+        "tertiary-dim": "#a90710",
+        "surface-variant": "#dee3e6",
+        "secondary-fixed": "#d4e4f5",
+        "surface-dim": "#d5dbdd",
+        "surface-bright": "#f8f9fa",
+        "primary": "#12639e",
+        "primary-fixed-dim": "#71b0f0",
+        "inverse-primary": "#7fbdff",
+        "on-secondary-container": "#445461",
+        "on-error": "#fff7f6",
+        "on-error-container": "#6e0a12",
+        "primary-dim": "#00568e",
+        "tertiary-fixed": "#fb4b41",
+        "error-dim": "#67040d",
+        "secondary-fixed-dim": "#c6d6e7",
+        "on-tertiary": "#fff7f6",
+        "on-surface": "#2d3335",
+        "secondary-dim": "#455563",
+        "surface-container-high": "#e5e9eb",
+        "inverse-surface": "#0c0f10",
+        "secondary": "#51616f",
+        "tertiary": "#bb1b1b",
+        "on-tertiary-container": "#110000",
+        "on-surface-variant": "#5a6062",
+        "surface": "#f8f9fa",
+        "on-primary-fixed-variant": "#00426e",
+        "tertiary-container": "#fb4b41",
+        "outline-variant": "#adb3b5",
+        "inverse-on-surface": "#9b9d9e",
+        "on-tertiary-fixed": "#000000",
+        "on-secondary-fixed-variant": "#4d5d6b",
+        "on-secondary": "#f6f9ff",
+        "background": "#f8f9fa",
+        "on-background": "#2d3335",
+        "primary-fixed": "#7fbdff",
+        "tertiary-fixed-dim": "#e93e36"
+      },
+      fontFamily: {
+        "headline": ["Manrope", "sans-serif"],
+        "body": ["Manrope", "sans-serif"],
+        "label": ["Inter", "sans-serif"]
+      },
+      borderRadius: {
+        "DEFAULT": "1rem",
+        "lg": "2rem",
+        "xl": "3rem",
+        "full": "9999px"
+      },
+      animation: {
+        'ping-slow': 'ping 2s cubic-bezier(0, 0, 0.2, 1) infinite',
+        'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite'
+      }
+    },
+  },
+  plugins: [],
+}
